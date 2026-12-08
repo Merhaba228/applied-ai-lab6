@@ -54,5 +54,3 @@ GitHub Actions собирает образ, запускает контейне�
 ```bash
 python scripts/check_api.py
 ```
-
-Образ собирается по [примеру из документации FastAPI](https://fastapi.tiangolo.com/deployment/docker/).
